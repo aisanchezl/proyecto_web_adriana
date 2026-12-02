@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Café Caliente</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato&family=Mea+Culpa&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    </head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <h1 class="logo-texto">
+                    <i class="fa-solid fa-mug-hot"></i> Café Caliente
+                </h1>
+                <ul class="nav-menu">
+                    <li>
+                        <a href="index.html" class="nav-links">Inicio</a>
+                    </li>
+                    <li>
+                        <a href="nosotros.html" class="nav-links">Nosotros</a>
+                    </li>
+                    <li>
+                        <a href="productos.html" class="nav-links">Productos</a>
+                    </li>
+                    <li>
+                        <a href="contacto.html" class="nav-links">Contactos</a>
+                    </li>
+                </ul>
+            </a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero-banner">
+            <div class="banner">
+                <h1 class="text-warning">Contáctanos</h1>
+                <p class="fs-4">Estamos listos para atender tus dudas o consultas.</p>
+                </p>
+                <a href="#mensaje" class="btn btn-outline-warning mt-3 rounded-pill">Escríbenos</a>
+            </div>
+
+
+        </section>
+        <section id="mensaje" class="container my-5">
+    <div class="row g-4 mb-5">
+        <div class="col-lg-6">
+            <h2 class="subtitulo fw-bold mb-3 text-center">Envíanos un mensaje</h2>
+            <div class="caja-contacto p-4">
+                <form id="formularioCafe" novalidate>
+                    <div class="mb-3">
+                        <label for="nombre" class="form-label fw-semibold">Nombre completo</label>
+                        <input type="text" class="form-control" id="nombre" placeholder="Ej. Leo Gonzales" required>
+                        <div class="invalid-feedback">Por favor, ingresa tu nombre.</div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="correo" class="form-label fw-semibold">Correo electrónico</label>
+                        <input type="email" class="form-control" id="correo" placeholder="ejemplo@gmail.com" required>
+                        <div class="invalid-feedback">Ingresa un correo electrónico válido.</div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="asunto" class="form-label fw-semibold">Motivo</label>
+                        <select class="form-select" id="asunto">
+                            <option selected>Consulta general</option>
+                            <option value="pedido">Pedido</option>
+                            <option value="eventos">Catering</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label for="textoMensaje" class="form-label fw-semibold">Mensaje</label>
+                        <textarea class="form-control" id="textoMensaje" rows="4"
+                            placeholder="Escribe aquí tu consulta..." required></textarea>
+                        <div class="invalid-feedback">Cuéntanos en qué podemos ayudarte.</div>
+                    </div>
+                    <button type="submit" class="btn btn-enviar w-100 py-2 rounded-pill">Enviar Mensaje</button>
+
+                    <div id="respuestaFormulario" class="mt-3"></div>
+                </form>
+            </div>
+        </div>
+
+                <div class="col-lg-6">
+                    <h2 class="subtitulo fw-bold mb-3 text-center">Nuestros horarios</h2>
+                    <div class="caja-contacto p-4">
+                        <div class="table-responsive">
+                            <table class="table table-bordered align-middle mb-0 tabla-horarios">
+                                <thead>
+                                    <tr>
+                                        <th>Dato</th>
+                                        <th>Detalle</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="fw-semibold"><i
+                                                class="fa-solid fa-location-dot me-2 text-warning"></i>Dirección</td>
+                                        <td>Av. Hola, Chorrillos, Lima</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="fw-semibold"><i
+                                                class="fa-solid fa-phone me-2 text-warning"></i>Teléfono</td>
+                                        <td>+51 999 999 999</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="fw-semibold"><i
+                                                class="fa-solid fa-envelope me-2 text-warning"></i>Correo</td>
+                                        <td>hola@cafecaliente.pe</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="fw-semibold"><i class="fa-solid fa-clock me-2 text-warning"></i>Lunes
+                                            a Viernes</td>
+                                        <td>8:00 a.m. – 9:30 p.m.</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="fw-semibold"><i
+                                                class="fa-solid fa-clock me-2 text-warning"></i>Sábados y Domingos</td>
+                                        <td>9:30 a.m. – 10:00 p.m.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="mapa">
+            <div class="container pt-5 pb-5">
+            <h2 class="subtitulo fw-bold mb-3 text-center">Nuestra Ubicación</h2>
+            <div class="ratio ratio-21x9 shadow rounded overflow-hidden">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3900.842764681623!2d-77.03159132414286!3d-12.122905543323082!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c8199ea33425%3A0xb4159c7260403b31!2sAv.%20Jos%C3%A9%20Larco%2C%20Miraflores%2015074!5e0!3m2!1ses-419!2spe!4v1700000000000!5m2!1ses-419!2spe"
+                    style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                    title="Mapa de Café Caliente">
+                </iframe>
+            </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer-cafe pt-4 pb-3 mt-auto">
+        <div class="container">
+            <div class="row gy-3 align-items-center text-center text-md-start">
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-1">
+                        <i class="fa-solid fa-mug-hot text-warning"></i> Café Caliente
+                    </h5>
+                    <p class="text-white-50 mb-0">El aroma y sabor que despiertan tus mejores momentos.</p>
+                </div>
+
+                <div class="col-md-5 text-center">
+                    <ul class="list-inline mb-0">
+                        <li class="list-inline-item mx-2">
+                            <a href="index.html" class="footer-enlace">Inicio</a>
+                        </li>
+                        <li class="list-inline-item mx-2">
+                            <a href="nosotros.html" class="footer-enlace">Nosotros</a>
+                        </li>
+                        <li class="list-inline-item mx-2">
+                            <a href="productos.html" class="footer-enlace">Productos</a>
+                        </li>
+                        <li class="list-inline-item mx-2">
+                            <a href="contacto.html" class="footer-enlace">Contactos</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3 text-center text-md-end">
+                    <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer"
+                        class="footer-social me-2" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="footer-social"
+                        aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                </div>
+
+            </div>
+
+            <hr class="border-secondary my-3">
+
+            <p class="text-center small text-white-50 mb-0">
+                &copy; 2026 Café Caliente.
+            </p>
+        </div>
+    </footer>
+    <a href="https://wa.me/51954187380" target="_blank"
+        style="position: fixed; bottom: 20px; right: 20px; background: #25D366; color: white; width: 55px; height: 55px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 30px; z-index: 99; text-decoration: none;">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script></body>
+
+</html>
